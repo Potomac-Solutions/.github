@@ -26,25 +26,12 @@ Book a call, send a text or write to us, and you get one of us.
 
 <!-- pricing:start -->
 
-| Service | Price (USD) | Promotion |
+| | | |
 | --- | --- | --- |
-| Simple landing page | $0 one-time | Founding client price · through 2027-01-31 · regular $99 one-time |
-| Standout landing page | $499 one-time | Founding client price · through 2027-01-31 · regular $799 one-time |
-| Complete website | $999 one-time | Founding client price · through 2027-01-31 · regular $1,499 one-time |
-| Cinematic website | $1,999 one-time | Founding client price · through 2027-01-31 · regular $2,999 one-time |
-| Hosting | $20/mo or $200/yr |  |
-| Hosting + maintenance | $39/mo or $390/yr |  |
-| Managed website | $69/mo or $690/yr |  |
-| App setup | $1,499 one-time |  |
-| App hosting and support | $39/mo or $390/yr |  |
-| Custom application | From $3,000 one-time |  |
-| Automation | From $250 one-time |  |
-| Hourly rate | $75/hr |  |
-| Blog setup | $50 one-time |  |
-| Marketing | $50/mo or $500/yr |  |
-| Google listing setup | $99 one-time |  |
-| Domain name management | At cost + $10/yr |  |
-| Page update | $25 one-time |  |
+| 🌐 **Simple landing page**<br>**$0 one-time**<br><sub>Founding client price · through 2027-01-31 · regular $99 one-time</sub><br>A polished one-page site with your photos, services, hours and contact details. Free shared hosting, or take the files. | 🎯 **Standout landing page**<br>**$499 one-time**<br><sub>Founding client price · through 2027-01-31 · regular $799 one-time</sub><br>A branded page with your prices, common questions, a request form and motion made for your business. | 🧭 **Complete website**<br>**$999 one-time**<br><sub>Founding client price · through 2027-01-31 · regular $1,499 one-time</sub><br>A full business website with separate pages, forms, visitor counts and smooth page transitions. |
+| 🎬 **Cinematic website**<br>**$1,999 one-time**<br><sub>Founding client price · through 2027-01-31 · regular $2,999 one-time</sub><br>A website built around motion, video and scroll-driven storytelling. | 🛠️ **Hosting and support**<br>Hosting: **$20/mo or $200/yr**<br>Hosting + maintenance: **$39/mo or $390/yr**<br>Managed website: **$69/mo or $690/yr**<br>Keep your site online, maintained or managed. Bigger changes get their own quote. | ⚙️ **Apps and automations**<br>App setup: **$1,499 one-time**<br>App hosting and support: **$39/mo or $390/yr**<br>Custom application: **From $3,000 one-time**<br>Automation: **From $250 one-time**<br>Ready-to-customize apps, bespoke software and n8n workflows. Custom work is quoted. |
+| 💬 **Talk it through**<br>**$75/hr**<br>Start with a free introductory call. Bring a problem, leave with a plain answer. | 📣 **Marketing**<br>**$50/mo or $500/yr**<br>Facebook, Instagram and LinkedIn content, a blog post and a customer newsletter. | 📝 **Blog setup**<br>**$50 one-time**<br>A blog matched to your site, so readers never feel they have left. Requires a hosting plan. |
+| 🔗 **Domain name management**<br>**At cost + $10/yr**<br>We register and manage your domain, and it stays yours. | 📍 **Google listing setup**<br>**$99 one-time**<br>Set up or clean up your Google Business listing. Included with a paid website. | ✏️ **Page update**<br>**$25 one-time**<br>Keep the information on your existing page up to date. |
 
 <!-- pricing:end -->
 
@@ -52,11 +39,11 @@ Prices are public; custom work gets a written quote before paid work begins. See
 
 ## See the difference, with your business on it
 
-Three example sites for the same made-up Harpers Ferry raft company:
+Four example sites for the same made-up Harpers Ferry raft company, one for each website tier:
 
-[**Simple landing page demo**](https://free-landing-page-example.potomac.solutions/) · [**Standout landing page demo**](https://custom-landing-page.potomac.solutions/) · [**Complete website demo**](https://business-website-example.potomac.solutions/)
+[**Simple landing page demo**](https://free-landing-page-example.potomac.solutions/) · [**Standout landing page demo**](https://custom-landing-page.potomac.solutions/) · [**Complete website demo**](https://business-website-example.potomac.solutions/) · [**Cinematic website demo**](https://cinematic-landing-page.potomac.solutions/)
 
-On [**Your Place**](https://potomac.solutions/your-place/), tell us your business name, town and trade, and we'll put your business on all three, plus the demo app that fits it, with a QR code to open it on your phone. The links last a day.
+On [**Your Place**](https://potomac.solutions/your-place/), tell us your business name, town and trade, and we'll put your business on the examples, plus the demo app that fits it, with a QR code to open it on your phone. The links last a day.
 
 ## How we work
 
