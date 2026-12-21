@@ -1,0 +1,47 @@
+name: Sync profile pricing
+
+on:
+  schedule:
+    - cron: '17,47 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/sync-pricing.yml'
+      - 'scripts/sync-pricing*.mjs'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-pricing
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '22'
+      - name: Test pricing renderer
+        run: node --test scripts/sync-pricing.test.mjs
+      - name: Fetch current public pricing
+        run: curl --fail --silent --show-error --retry 3 --max-time 30 --proto '=https' https://potomac.solutions/pricing.json --output "$RUNNER_TEMP/pricing.json"
+      - name: Render pricing in the organization profile
+        run: node scripts/sync-pricing.mjs "$RUNNER_TEMP/pricing.json"
+      - name: Commit changed prices only
+        run: |
+          if git diff --quiet -- profile/README.md; then
+            echo "Pricing is already current."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- profile/README.md
+          git commit -m 'Sync public website pricing'
+          git push origin HEAD:main
