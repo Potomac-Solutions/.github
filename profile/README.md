@@ -24,19 +24,37 @@ Book a call, send a text or write to us, and you get one of us.
 
 ## What we do
 
-| | | |
-| --- | --- | --- |
-| 🌐 **Free business page**<br>**$0, always.** A polished, photo-rich page for your business at `yourname.potomac.solutions`, or we send you the files. | 🎯 **Custom landing page**<br>**$299 one-time.** Your prices, common questions and a request form, with motion made for your business. | 🧭 **Business website**<br>**$699 one-time.** Five pages, with motion on every page and a film behind the headline if you want one. |
-| 🛠️ **Hosting and support**<br>Hosting $15/mo · with maintenance $35/mo · managed website $50/mo (or 10× that by the year). No unlimited edits: bigger changes get their own quote. | ⚙️ **Custom applications**<br>Starting around $1,000, each one estimated, including n8n automations. Written quote within two business days. | 💬 **Talk it through**<br>First 30 minutes free, then $75/hr. Bring a problem, leave with a plain answer. |
-| 📣 **Social media**<br>$50/mo or $500/yr. Facebook, Instagram and LinkedIn, mirrored to a blog on your own site. | 📝 **Blog setup**<br>$50 one-time. A blog on your site that matches it, so readers never notice they've left. | 🔗 **Domain names**<br>At cost plus $10/yr. We register and manage it, and it stays yours. |
+<!-- pricing:start -->
 
-Prices are public, and anything beyond the free page gets a written quote before paid work begins. See the [full services page](https://potomac.solutions/services/).
+| Service | Price (USD) | Promotion |
+| --- | --- | --- |
+| Simple landing page | $0 one-time | Founding client price · through 2027-01-31 · regular $99 one-time |
+| Standout landing page | $499 one-time | Founding client price · through 2027-01-31 · regular $799 one-time |
+| Complete website | $999 one-time | Founding client price · through 2027-01-31 · regular $1,499 one-time |
+| Cinematic website | $1,999 one-time | Founding client price · through 2027-01-31 · regular $2,999 one-time |
+| Hosting | $20/mo or $200/yr |  |
+| Hosting + maintenance | $39/mo or $390/yr |  |
+| Managed website | $69/mo or $690/yr |  |
+| App setup | $1,499 one-time |  |
+| App hosting and support | $39/mo or $390/yr |  |
+| Custom application | From $3,000 one-time |  |
+| Automation | From $250 one-time |  |
+| Hourly rate | $75/hr |  |
+| Blog setup | $50 one-time |  |
+| Marketing | $50/mo or $500/yr |  |
+| Google listing setup | $99 one-time |  |
+| Domain name management | At cost + $10/yr |  |
+| Page update | $25 one-time |  |
+
+<!-- pricing:end -->
+
+Prices are public; custom work gets a written quote before paid work begins. See the [full services page](https://potomac.solutions/services/) for what's included and offer terms.
 
 ## See the difference, with your business on it
 
-Three example sites for the same made-up Harpers Ferry raft company, one for each tier:
+Three example sites for the same made-up Harpers Ferry raft company:
 
-[**Free business page**](https://free-landing-page-example.potomac.solutions/) · [**$299 custom landing page**](https://custom-landing-page.potomac.solutions/) · [**$699 business website**](https://business-website-example.potomac.solutions/)
+[**Simple landing page demo**](https://free-landing-page-example.potomac.solutions/) · [**Standout landing page demo**](https://custom-landing-page.potomac.solutions/) · [**Complete website demo**](https://business-website-example.potomac.solutions/)
 
 On [**Your Place**](https://potomac.solutions/your-place/), tell us your business name, town and trade, and we'll put your business on all three, plus the demo app that fits it, with a QR code to open it on your phone. The links last a day.
 
@@ -87,9 +105,9 @@ Made-up businesses with working software behind them. Sign in as the owner, the 
 
 <div align="center">
 
-**Have a business and an idea?** Your first page is free.
+**Have a business and an idea?** Let's talk.
 
-[**Start with a free page →**](https://potomac.solutions) · [See it with your business](https://potomac.solutions/your-place/) · [Book a free call](https://potomac.solutions/book/)
+[**Get started →**](https://potomac.solutions) · [See it with your business](https://potomac.solutions/your-place/) · [Book a free call](https://potomac.solutions/book/)
 
 <sub>Potomac Solutions · Gormania, West Virginia</sub>
 
